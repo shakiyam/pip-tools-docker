@@ -1,0 +1,5 @@
+# Raises highestUserWastedPercent from the default 0.1 to 0.3 because microdnf rewrites the base image's ~24 MB rpmdb.sqlite when installing Python, which is unavoidable on Oracle Linux slim images
+rules:
+  lowestEfficiency: 0.9
+  highestWastedBytes: disabled
+  highestUserWastedPercent: 0.3
